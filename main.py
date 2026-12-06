@@ -2,9 +2,9 @@
 
 The take is unhedged and specific: agents did not make junior
 developers obsolete - they forced senior developers to admit most of
-their job was boilerplate they were too proud to automate. It names
-a real practice (boilerplate), holds up as true in real work, and is
-phrased to be repeated.
+their job was boilerplate they were too proud to automate, named
+concretely as CRUD endpoints and YAML. It names a real practice,
+holds up as true in real work, and is phrased to be repeated.
 
 Gate guard: the entry must be UTF-8 text of 1 to 199 characters, a
 single line, and not only white space - the same gate the sealed
@@ -16,8 +16,8 @@ from pathlib import Path
 
 ENTRY = (
     "AI coding agents didn't make junior developers obsolete \u2014 they "
-    "made senior developers admit most of their job was boilerplate "
-    "they were too proud to automate."
+    "made senior developers admit most of their job was CRUD endpoints "
+    "and YAML they were too proud to automate."
 )
 
 MIN_CHARS = 1
